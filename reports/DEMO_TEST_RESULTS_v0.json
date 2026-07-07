@@ -1,0 +1,31 @@
+{
+  "final_status": "PASS",
+  "demo_tests_total": 31,
+  "demo_tests_passed": 31,
+  "demo_tests_failed": 0,
+  "details": [
+    {
+      "file": "tests\\test_builder.py",
+      "status": "PASS",
+      "count": 7
+    },
+    {
+      "file": "tests\\test_governed_admission_adapter.py",
+      "status": "PASS",
+      "count": 3
+    },
+    {
+      "file": "tests\\test_no_runtime_claims.py",
+      "status": "PASS",
+      "count": 9
+    },
+    {
+      "file": "tests\\test_non_claims.py",
+      "status": "PASS",
+      "count": 12
+    }
+  ],
+  "governed_admission_dependency_found": true,
+  "governed_admission_tests_run": true,
+  "governed_admission_test_result": "PASS: neverthought-governed-admission_BUILT_AND_VALIDATED"
+}

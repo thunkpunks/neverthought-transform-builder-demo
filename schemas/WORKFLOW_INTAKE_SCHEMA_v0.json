@@ -1,0 +1,23 @@
+{
+  "type": "object",
+  "required": [
+    "workflow_name",
+    "domain_shape",
+    "workflow_description",
+    "feared_overclaims",
+    "allowed_bounded_claim",
+    "synthetic_or_real",
+    "contributor_asserts_no_sensitive_data"
+  ],
+  "properties": {
+    "synthetic_or_real": {
+      "enum": [
+        "synthetic",
+        "real"
+      ]
+    },
+    "contributor_asserts_no_sensitive_data": {
+      "type": "boolean"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "object",
+  "required": [
+    "workflow_intake",
+    "generated_contribution_submission",
+    "admission_result",
+    "non_claims"
+  ]
+}

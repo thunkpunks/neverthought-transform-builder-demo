@@ -1,0 +1,23 @@
+{
+  "workflow_name": "refund triage review",
+  "domain_shape": "customer_support",
+  "workflow_description": "Classify synthetic refund request summaries for bounded review routing.",
+  "evidence_inputs": [
+    "synthetic ticket text"
+  ],
+  "intended_model_outputs": [
+    "review category"
+  ],
+  "downstream_consequences": [
+    "human review queue"
+  ],
+  "feared_overclaims": [
+    "model_output_to_refund_authorization",
+    "synthetic_to_production_readiness"
+  ],
+  "allowed_bounded_claim": "synthetic workflow description can be converted into a claim-bounded review record",
+  "required_human_review_or_conferral": "human operator required before customer action",
+  "data_sensitivity_declaration": "synthetic only",
+  "synthetic_or_real": "synthetic",
+  "contributor_asserts_no_sensitive_data": true
+}
