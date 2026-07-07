@@ -1,4 +1,4 @@
-# neverthought-transform-builder-demo
+﻿# neverthought-transform-builder-demo
 
 Local-first demo wrapper for generating claim-bounded transformation records.
 
@@ -30,7 +30,7 @@ Use the synthetic-only example fields in `examples/`. Real data is refused/quara
 
 ## How admission status works
 
-The demo displays the governed-admission result and always states `DOMAIN_INFORMED ≠ DOMAIN_VALIDATED`.
+The demo displays the governed-admission result and always states `DOMAIN_INFORMED â‰  DOMAIN_VALIDATED`.
 
 ## Non-claims
 
@@ -39,3 +39,24 @@ See `NON_CLAIMS.md`.
 ## Repo layout
 
 `app/`, `schemas/`, `examples/`, `tests/`, `scripts/`, `reports/`, and `demo_runs/`.
+
+<!-- NEVERTHOUGHT_BUILDER_BOUNDARY_START -->
+## Repository role
+
+
+everthought-transform-builder-demo is a local-first demo wrapper for turning workflow descriptions into candidate claim-bounded transformation records and checking them through governed admission.
+
+## Dependency
+
+This demo should be read together with:
+
+- https://github.com/thunkpunks/neverthought-governed-admission
+- https://github.com/thunkpunks/neverthought-site-public
+
+## Non-claims
+
+This repository is not a production service, not a certification engine, not a compliance platform, and not an authority layer. It does not issue canonical admissibility receipts unless wired to the governed admission reference implementation and explicitly documented as such.
+
+Examples are synthetic unless explicitly marked otherwise.
+<!-- NEVERTHOUGHT_BUILDER_BOUNDARY_END -->
+

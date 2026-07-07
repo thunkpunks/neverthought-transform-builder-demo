@@ -1,25 +1,12 @@
-# NON_CLAIMS
+﻿# Non-claims
 
-This demo does not claim:
-- commercial service
-- shop window
-- established consumer
-- certification
-- compliance
-- legal authority
-- domain validation
-- deployment readiness
-- operational readiness
-- runtime
-- Gate
-- admissibility
-- receipt
-- replay
-- E1
-- Epistemic Wind Tunnel service
-- production workflow governance
-- authority assignment
-- standing conferral
-- next-lane authorization
-- pipeline composition
-- promotion
+This repository does not claim to be:
+
+- a hosted compliance platform
+- a certification service
+- a production admissibility API
+- a legal, regulatory, clinical, cyber, AML, or supply-chain validation system
+- an authority layer
+- a replacement for governed admission
+
+It is a local-first demo wrapper for preparing candidate claim-bounded transformation records.
